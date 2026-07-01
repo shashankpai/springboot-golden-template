@@ -1,0 +1,17 @@
+# CODEOWNERS — every PR must be approved by the owning team.
+# See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owner for all files not matched below
+*                          @${{ values.githubOrg }}/${{ values.owner }}
+
+# CI / CD configuration — platform team approval required
+.github/                   @${{ values.githubOrg }}/platform-engineering
+
+# Quality gate configuration — platform team approval required
+checkstyle/                @${{ values.githubOrg }}/platform-engineering
+spotbugs/                  @${{ values.githubOrg }}/platform-engineering
+pmd/                       @${{ values.githubOrg }}/platform-engineering
+owasp/                     @${{ values.githubOrg }}/platform-engineering
+
+# Database migrations — DBA review required
+src/main/resources/db/     @${{ values.githubOrg }}/platform-engineering

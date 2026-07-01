@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!DOCTYPE suppressions PUBLIC
+    "-//Checkstyle//DTD SuppressionFilter Configuration 1.2//EN"
+    "https://checkstyle.org/dtds/suppressions_1_2.dtd">
+
+<suppressions>
+  <!-- MapStruct generated sources -->
+  <suppress files=".*MapperImpl\.java" checks=".*"/>
+  <!-- Test files — relax hidden field and method length -->
+  <suppress files=".*Test\.java" checks="HiddenField"/>
+  <suppress files=".*IT\.java"   checks="HiddenField"/>
+  <suppress files=".*Test\.java" checks="MethodLength"/>
+  <suppress files=".*IT\.java"   checks="MethodLength"/>
+</suppressions>

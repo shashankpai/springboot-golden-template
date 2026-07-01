@@ -1,0 +1,19 @@
+# Normalise line endings to LF in the repository
+* text=auto eol=lf
+
+# Shell scripts must be LF
+*.sh text eol=lf
+mvnw text eol=lf
+
+# Windows batch files use CRLF
+*.cmd text eol=crlf
+mvnw.cmd text eol=crlf
+
+# Binary files — do not diff or merge
+*.jar binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.zip binary
+*.gz binary

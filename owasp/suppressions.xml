@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suppressions xmlns="https://jeremylong.github.io/DependencyCheck/dependency-suppression.1.3.xsd">
+  <!--
+    Add suppressions here for false positives after review.
+    Each suppression must include a documented justification and an expiry date.
+
+    Example:
+    <suppress until="2026-12-31Z">
+      <notes>CVE-XXXX-YYYY: False positive. Library does not use the vulnerable code path.</notes>
+      <cve>CVE-XXXX-YYYY</cve>
+    </suppress>
+  -->
+</suppressions>
